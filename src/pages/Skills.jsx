@@ -24,24 +24,29 @@ const Skills = () => {
             subSkills:[
                 {
                     name:"React.js",
+                    percent:95,
                     logo: <FaReact className = "text-cyan-300 text-2xl"/>
 
                 },
                 {
                     name:"Node.js",
+                    percent: 90,
                     logo: <FaNodeJs className="text-cyan-300 text-2xl" />
                 },
                 {
                     name: "Tailwindcss",
+                    percent: 80,
                     logo: <SiTailwindcss className="text-cyan-300 text-2xl" />
 
                 },
                 {
                     name: "Express.js",
+                    percent: 95,
                     logo: <FaNodeJs className="text-cyan-300 text-2xl" />
                 },
                 {
                     name:"PHP",
+                    percent: 89,
                     logo: <FaPhp className="text-cyan-300 text-2xl" />
 
                 }
@@ -56,19 +61,23 @@ const Skills = () => {
             subSkills: [
                 {
                     name: "Agentic AI",
+                    percent: 75,
                     logo: <FaRobot className="text-cyan-300 text-2xl" />
 
                 },
                 {
                     name: "Generative AI",
+                    percent: 65,
                     logo: <FaRobot className="text-cyan-300 text-2xl" />
                 },
                 {
                     name: "Langchain",
+                    percent: 50,
                     logo: <SiLangchain className="text-cyan-300 text-2xl" />
                 },
                 {
                     name: "Langgraph",
+                    percent: 90,
                     logo: <SiLanggraph className="text-cyan-300 text-2xl" />
                 }
             ]
@@ -82,16 +91,19 @@ const Skills = () => {
             subSkills: [
                 {
                     name: "Schema design",
+                    percent: 95,
                     logo: <TbSchema className="text-cyan-300 text-2xl" />
 
                 },
                 {
                     name: "MYSQL",
+                    percent: 80,
                     logo: <GrMysql className="text-cyan-300 text-2xl" />
 
                 },
                 {
                     name: "MongoDB",
+                    percent: 83,
                     logo: <SiMongodb className="text-cyan-300 text-2xl" />
                 }
             ]
@@ -105,18 +117,23 @@ const Skills = () => {
             subSkills: [
                 {
                     name: "Factory Pattern",
+                    percent: 95,
                 },
                 {
-                    name: "Abstract Factory Pattern"
+                    name: "Abstract Factory Pattern",
+                    percent: 95,
                 },
                 {
                     name: "Decorator Pattern",
+                    percent: 95,
                 },
                 {
                     name: "Observer Pattern",
+                    percent: 95,
                 },
                 {
                     name: "SOLID principles",
+                    percent: 95,
                 }
             
             ]
@@ -130,9 +147,11 @@ const Skills = () => {
             subSkills: [
                 {
                     name: "Object Oriented Programming",
+                    percent: 98,
                 },
                 {
-                    name: "Data Structures and Algorithms"
+                    name: "Data Structures and Algorithms",
+                    percent: 81,
                 }
             ]
         }

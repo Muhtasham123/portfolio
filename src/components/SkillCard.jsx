@@ -1,6 +1,7 @@
 import React from 'react'
 import PercentCircle from './PercentCircle'
 import { FaReact } from "react-icons/fa6";
+import PercentBar from './PercentBar';
 
 const SkillCard = ({index, skill:{mainSkill, subSkills}}) => {
   return (
@@ -17,7 +18,8 @@ const SkillCard = ({index, skill:{mainSkill, subSkills}}) => {
                     return <li key={index}
                     className = "flex items-center gap-2 mt-2">
                         {skill.logo}
-                        <p className="text-gray-300">{skill.name}</p>
+                        <p className="text-gray-300 mr-5">{skill.name}</p>
+                        <PercentBar percentage={skill.percent}/>
                     </li>
                 })
             }
